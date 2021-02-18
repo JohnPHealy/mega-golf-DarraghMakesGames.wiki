@@ -20,7 +20,7 @@ Mud sticking script. I added 2 functions to the BallMovement script, one that ca
 ### Preliminary Sketch:
 ![](https://i.imgur.com/lxEWCTM.jpg)
 
-### Implemented level in Unity:
+### In-engine Screenshot:
 ![](https://i.imgur.com/TggmVsX.png)
 
 ## Attributions:
