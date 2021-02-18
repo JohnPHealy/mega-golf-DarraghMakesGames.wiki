@@ -4,7 +4,22 @@ Taking my inspiration from the megalithic Celtic era up to the Early Christian p
 
 The 3 current holes are themed around 3 major periods of Celtic history - Prehistoric (Stonehenge), Pre-Christian (Giant's Causeway) and Early Christian (Celtic Church).
 
-Unifying features: old Celtic theme, stone texture, golf flag
+## Unifying features: 
+Ancient Celtic theme
+Stone textures
+Prefab golf flag
+
+## Attributiions:
+
+Celtic MD font from Dafont https://www.dafont.com/celtic-md.font
+
+Music: Celtic Impulse from Incompetech 
+"Celtic Impulse" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Golf ball sound: Mixkit https://mixkit.co/free-sound-effects/golf/ under the Mixkit Free Sound Effect license https://mixkit.co/license/#sfxFree
+
 
 ![](https://www.history.com/.image/ar_16:9%2Cc_fill%2Ccs_srgb%2Cfl_progressive%2Cg_faces:center%2Cq_auto:good%2Cw_768/MTcwNTgwODc3NzUzOTg0MjYy/d8785430-77ae-45e9-9d4c-daa3b42f79b2.jpg)
 
