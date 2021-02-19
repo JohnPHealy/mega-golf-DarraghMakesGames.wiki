@@ -10,7 +10,11 @@ The inspiration from this level came from the structure of the Stonehenge ruin, 
 
 ## Unique Behaviours:
 
-Mud sticking script. I added 2 functions to the BallMovement script, one that causes the "shotForce" to be reduced to 0.5 which greatly reduces the speed of the ball, and another to set the shotForce back to the default (of 5). I then placed a script on the polygonal shapes I defined for muddy areas - "MudStick.cs". This script uses OnTriggerEnter and OnTriggerExit to call on the functions in the BallMovement script.
+Particle system simulating rain attached to the main camera.
+
+Mud sticking script. I added 2 functions to the BallMovement script, one that causes the "shotForce" to be reduced to 0.5, and affects the current Rigidbody Speed, which greatly reduces the speed of the ball, and another to set the shotForce back to the default (of 5). 
+
+I then placed a script on the polygonal shapes I defined for muddy areas - "MudStick.cs". This script uses OnTriggerEnter and OnTriggerExit to call on the functions in the BallMovement script.
 
 ## Images:
 
