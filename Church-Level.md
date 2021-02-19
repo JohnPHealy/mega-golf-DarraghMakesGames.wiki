@@ -1,6 +1,6 @@
 The 3rd level in the sequence, this one is the most difficult, requiring precision shots. Historically, this is the latest, being based on Celtic Christian churches at the later end of the Early Christian period in Ireland (~1000 AD). In contrast with the earlier levels, this takes place indoors, with many straight edges and angles.
 
-The actual route is quite straightforward - the player begins at the bottom of a ramp. They must make their way up this ramp to a platform (stool), at which point they push over a bench / pew which is resting at a 90° angle, as if the Church is in a state of disuse. The player must hit the bench to cause it to fall down. This completes the path to the stone alter, in which the hole is carved.
+The actual route is quite straightforward - the player begins at the bottom of a ramp. They must make their way up this ramp to a platform (stool), at which point they push over a bench / pew which is resting at a 90° angle, as if the Church is in a state of disuse. The player must hit the bench to cause it to fall down. This completes the path to the stone altar, in which the hole is carved.
 
 In my initial sketches, the ramp to the stool was planned to be wooden - however, I felt the books in a stack provided greater visual variety and also emphasises the monastic preoccupation with literature of the period.
 
