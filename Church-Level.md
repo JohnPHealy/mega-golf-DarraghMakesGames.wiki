@@ -4,6 +4,8 @@ The actual route is quite straightforward - the player begins at the bottom of a
 
 In my initial sketches, the ramp to the stool was planned to be wooden - however, I felt the books in a stack provided greater visual variety and also emphasises the monastic preoccupation with literature of the period.
 
+This course is the smallest and has the most "tame" atmosphere, so I did not apply movement to the camera - it gives a sense of stillness to the room.
+
 ## Unique Behaviours:
 
 I used an OnTriggerEnter script to cause the animation of the bench falling to play once. This script is attached to a thin cuboid shape directly adjacent to the bench.
