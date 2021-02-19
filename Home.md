@@ -8,6 +8,8 @@ The 3 current holes are themed around 3 major periods of Celtic history - Prehis
 * Ancient Celtic theme
 * Stone textures
 * Prefab golf flag
+* Par count for each level
+* Music
 
 ## Attributiions:
 
