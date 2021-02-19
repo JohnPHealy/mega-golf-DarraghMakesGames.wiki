@@ -10,6 +10,8 @@ A moving horizontal column forms a bridge. The player must carefully time their 
 
 I recorded 3 keyframes for an animator to cause the bridge to repeatedly extend and retract. Through playtesting with family members, I determined a speed of the animation which provided a fair amount of time to cross while still being challenging.
 
+I created a new Physic Material for the slide column with reduced friction - the default friction caused the ball to slide down far too slowly.
+
 ## Images:
 
 ### Miro Moodboard:
