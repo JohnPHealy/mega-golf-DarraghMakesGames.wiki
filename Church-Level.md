@@ -8,6 +8,8 @@ In my initial sketches, the ramp to the stool was planned to be wooden - however
 
 I used an OnTriggerEnter script to cause the animation of the bench falling to play once. This script is attached to a thin cuboid shape directly adjacent to the bench.
 
+Once the bench falls, there is another onTriggerEnter that enables a particle system, simulating a small puff of dust caused by the bench hitting the stone.
+
 ## Images:
 
 ### Miro Moodboard:
