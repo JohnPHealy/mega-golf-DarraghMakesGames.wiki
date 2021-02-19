@@ -10,6 +10,8 @@ The inspiration from this level came from the structure of the Stonehenge ruin, 
 
 ## Unique Behaviours:
 
+As the start level, it has the main menu UI in front at the start. Both the ball and the score UI are disabled at runtime, and are enabled again once "Start" is clicked on the main menu. 
+
 Particle system simulating rain attached to the main camera.
 
 Mud sticking script. I added 2 functions to the BallMovement script, one that causes the "shotForce" to be reduced to 0.5, and affects the current Rigidbody Speed, which greatly reduces the speed of the ball, and another to set the shotForce back to the default (of 5). 
